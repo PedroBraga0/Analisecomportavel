@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Análise de Perfil</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Sistema de Análise Comportamental</h2>
+
+<input type="text" id="nome" placeholder="Digite seu nome">
+
+<button id="botao" onclick="iniciar()">Iniciar análise</button>
+
+<div id="loading" style="display:none;">
+<p id="status"></p>
+<div class="barra">
+<div class="progresso" id="progresso"></div>
+</div>
+</div>
+
+<div id="resultado"></div>
+
+<button id="refazer" onclick="refazer()" style="display:none; margin-top:15px;">
+Refazer teste
+</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
